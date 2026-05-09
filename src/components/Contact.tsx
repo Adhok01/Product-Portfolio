@@ -34,28 +34,34 @@ export default function Contact() {
           className="flex flex-wrap justify-center gap-6"
         >
           <a
-            href="mailto:hello@example.com"
+            href="mailto:adhokshajasn04@gmail.com"
             className="flex items-center gap-3 px-6 py-4 glass rounded-full hover:bg-foreground hover:text-background transition-all group"
           >
             <Mail size={20} className="group-hover:scale-110 transition-transform" />
             <span className="font-medium">Email Me</span>
           </a>
           <a
-            href="#"
+            href="https://www.linkedin.com/in/adhokshaja-srinivas"
+            target="_blank"
+            rel="noopener noreferrer"
             className="flex items-center gap-3 px-6 py-4 glass rounded-full hover:bg-foreground hover:text-background transition-all group"
           >
             <FaLinkedin size={20} className="group-hover:scale-110 transition-transform" />
             <span className="font-medium">LinkedIn</span>
           </a>
           <a
-            href="#"
+            href="https://github.com/Adhok01"
+            target="_blank"
+            rel="noopener noreferrer"
             className="flex items-center gap-3 px-6 py-4 glass rounded-full hover:bg-foreground hover:text-background transition-all group"
           >
             <FaGithub size={20} className="group-hover:scale-110 transition-transform" />
             <span className="font-medium">GitHub</span>
           </a>
           <a
-            href="#"
+            href="https://wa.me/91XXXXXXXXXX" 
+            target="_blank"
+            rel="noopener noreferrer"
             className="flex items-center gap-3 px-6 py-4 glass rounded-full hover:bg-foreground hover:text-background transition-all group"
           >
             <FaWhatsapp size={20} className="group-hover:scale-110 transition-transform" />

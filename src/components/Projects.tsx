@@ -8,39 +8,39 @@ import { FaGithub } from "react-icons/fa";
 const allProjects = [
   {
     id: 1,
-    title: "AI Meeting Summarizer",
-    description: "A tool that transcribes and summarizes product meetings, extracting action items and decisions automatically.",
-    tech: ["Next.js", "OpenAI Whisper", "GPT-4", "Tailwind"],
+    title: "AI ChatBot (LLM Powered)",
+    description: "An advanced chatbot powered by Large Language Models, designed for interactive and intelligent conversations.",
+    tech: ["Next.js", "OpenAI", "React", "Tailwind"],
     category: "AI",
-    github: "#",
-    live: "#",
+    github: "https://github.com/Adhok01/AI-ChatBot-LLM-Powered-",
+    live: "https://github.com/Adhok01/AI-ChatBot-LLM-Powered-",
   },
   {
     id: 2,
-    title: "Product Analytics Dashboard",
-    description: "Internal dashboard for tracking KPI metrics, user retention, and feature engagement.",
-    tech: ["React", "Tremor", "Supabase", "SQL"],
+    title: "Phishing Domain Detection",
+    description: "Machine learning based approach to detect and classify phishing domains to enhance web security.",
+    tech: ["Python", "Machine Learning", "Scikit-Learn", "Data Science"],
     category: "Data Science",
-    github: "#",
-    live: "#",
+    github: "https://github.com/Adhok01/phishing_domain_detection",
+    live: "https://github.com/Adhok01/phishing_domain_detection",
   },
   {
     id: 3,
-    title: "SaaS Pricing Optimizer",
-    description: "A/B testing platform specifically designed for pricing pages with statistical significance calculators.",
-    tech: ["Vue.js", "Python", "FastAPI"],
-    category: "Product",
-    github: "#",
-    live: "#",
+    title: "Burger King Website Clone",
+    description: "A high-fidelity clone of the Burger King website, focusing on responsive design and modern UI/UX.",
+    tech: ["HTML", "CSS", "JavaScript", "Responsive Design"],
+    category: "Web Apps",
+    github: "https://github.com/Adhok01/Burger-King-Website-",
+    live: "https://github.com/Adhok01/Burger-King-Website-",
   },
   {
     id: 4,
-    title: "DevRel Community Portal",
-    description: "Web application for managing developer community contributions and leaderboards.",
-    tech: ["Next.js", "Prisma", "Tailwind"],
+    title: "Modern Product Portfolio",
+    description: "A premium, SaaS-inspired product portfolio built with Next.js and Framer Motion.",
+    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "TypeScript"],
     category: "Web Apps",
-    github: "#",
-    live: "#",
+    github: "https://github.com/Adhok01/Product-Portfolio",
+    live: "https://github.com/Adhok01/Product-Portfolio",
   },
 ];
 
@@ -63,7 +63,7 @@ export default function Projects() {
             viewport={{ once: true }}
             className="text-3xl md:text-5xl font-extrabold tracking-tight mb-4 text-foreground"
           >
-            Other Projects
+            AI Products
           </motion.h2>
         </div>
 

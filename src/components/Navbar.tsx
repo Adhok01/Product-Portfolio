@@ -26,7 +26,7 @@ export default function Navbar() {
     { name: "About", href: "#about" },
     { name: "Case Studies", href: "#case-studies" },
     { name: "AI Systems", href: "#ai-systems" },
-    { name: "Projects", href: "#projects" },
+    { name: "AI Products", href: "#projects" },
     { name: "Skills", href: "#skills" },
   ];
 
