@@ -2,7 +2,6 @@
 
 import { motion } from "framer-motion";
 import { 
-  Github, 
   ExternalLink, 
   ArrowLeft, 
   Layers, 
@@ -16,6 +15,7 @@ import {
   ChevronRight,
   Workflow
 } from "lucide-react";
+import { FaGithub } from "react-icons/fa";
 import Link from "next/link";
 import { ProjectDetail } from "@/data/projects";
 
@@ -70,7 +70,7 @@ export default function ProjectDetailView({ project }: ProjectDetailViewProps) {
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 px-6 py-3 bg-foreground text-background rounded-full font-bold hover:opacity-90 transition-all"
                 >
-                  <Github size={20} /> GitHub Repo
+                  <FaGithub size={20} /> GitHub Repo
                 </a>
                 <a 
                   href={project.liveUrl} 
@@ -322,7 +322,7 @@ export default function ProjectDetailView({ project }: ProjectDetailViewProps) {
             </p>
             <div className="flex flex-wrap justify-center gap-6">
               <a href={project.githubUrl} className="flex items-center gap-2 font-bold hover:text-primary transition-colors">
-                <Github size={20} /> View Source
+                <FaGithub size={20} /> View Source
               </a>
               <a href={project.liveUrl} className="flex items-center gap-2 font-bold hover:text-primary transition-colors">
                 <ExternalLink size={20} /> Explore Live
