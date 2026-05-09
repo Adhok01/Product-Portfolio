@@ -59,7 +59,7 @@ export default function Contact() {
             <span className="font-medium">GitHub</span>
           </a>
           <a
-            href="https://wa.me/91XXXXXXXXXX" 
+            href="https://wa.me/91XXXXXXXXXX"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-3 px-6 py-4 glass rounded-full hover:bg-foreground hover:text-background transition-all group"

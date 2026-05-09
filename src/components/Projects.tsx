@@ -2,12 +2,14 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ExternalLink } from "lucide-react";
+import { ExternalLink, ArrowRight } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
+import Link from "next/link";
 
 const allProjects = [
   {
     id: 1,
+    slug: "ai-chatbot",
     title: "AI ChatBot (LLM Powered)",
     description: "An advanced chatbot powered by Large Language Models, designed for interactive and intelligent conversations.",
     tech: ["HTML", "JavaScript", "OpenAI", "CSS"],
@@ -17,6 +19,7 @@ const allProjects = [
   },
   {
     id: 2,
+    slug: "phishing-detection",
     title: "Phishing Domain Detection",
     description: "Machine learning based approach to detect and classify phishing domains using Python algorithms.",
     tech: ["Python", "Machine Learning", "Data Science", "HTML"],
@@ -26,6 +29,7 @@ const allProjects = [
   },
   {
     id: 3,
+    slug: "burger-king-clone",
     title: "Burger King Website Clone",
     description: "A high-fidelity clone of the Burger King website, focusing on responsive design and modern UI/UX.",
     tech: ["TypeScript", "Next.js", "React", "Tailwind"],
@@ -35,6 +39,7 @@ const allProjects = [
   },
   {
     id: 4,
+    slug: "product-portfolio",
     title: "Modern Product Portfolio",
     description: "A premium, SaaS-inspired product portfolio built with Next.js and Framer Motion.",
     tech: ["Next.js", "Tailwind CSS", "Framer Motion", "TypeScript"],
@@ -44,6 +49,7 @@ const allProjects = [
   },
   {
     id: 5,
+    slug: "portfolio-v1",
     title: "Personal Portfolio v1",
     description: "A clean and professional personal portfolio showcasing projects and skills.",
     tech: ["JavaScript", "HTML", "CSS", "React"],
@@ -53,6 +59,7 @@ const allProjects = [
   },
   {
     id: 6,
+    slug: "legacy-portfolio",
     title: "Legacy Portfolio",
     description: "An earlier iteration of my personal portfolio, focusing on foundational web development techniques.",
     tech: ["JavaScript", "React", "Tailwind"],
@@ -116,21 +123,31 @@ export default function Projects() {
                 className="glass rounded-2xl p-6 border border-border/50 hover:border-border transition-colors flex flex-col h-full"
               >
                 <div className="flex justify-between items-start mb-4">
-                  <h3 className="text-xl font-extrabold text-foreground">{project.title}</h3>
+                  <h3 className="text-xl font-extrabold text-foreground group-hover:text-primary transition-colors">
+                    {project.title}
+                  </h3>
                   <div className="flex gap-2 text-muted-foreground">
-                    <a href={project.github} className="hover:text-foreground transition-colors"><FaGithub size={20} /></a>
-                    <a href={project.live} className="hover:text-foreground transition-colors"><ExternalLink size={20} /></a>
+                    <a href={project.github} target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors"><FaGithub size={20} /></a>
+                    <a href={project.live} target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors"><ExternalLink size={20} /></a>
                   </div>
                 </div>
                 <p className="text-muted-foreground text-sm mb-6 flex-grow">
                   {project.description}
                 </p>
-                <div className="flex flex-wrap gap-2 mt-auto">
-                  {project.tech.map((t) => (
-                    <span key={t} className="text-xs px-2 py-1 bg-muted/50 rounded text-muted-foreground border border-border/50">
-                      {t}
-                    </span>
-                  ))}
+                <div className="flex items-center justify-between mt-auto">
+                  <div className="flex flex-wrap gap-2">
+                    {project.tech.slice(0, 2).map((t) => (
+                      <span key={t} className="text-[10px] px-2 py-0.5 bg-muted/50 rounded text-muted-foreground border border-border/50">
+                        {t}
+                      </span>
+                    ))}
+                  </div>
+                  <Link 
+                    href={`/ai-products/${project.slug}`}
+                    className="flex items-center gap-1 text-xs font-bold text-primary hover:gap-2 transition-all"
+                  >
+                    View Details <ArrowRight size={14} />
+                  </Link>
                 </div>
               </motion.div>
             ))}
