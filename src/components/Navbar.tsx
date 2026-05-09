@@ -23,7 +23,7 @@ export default function Navbar() {
   }, []);
 
   const navLinks = [
-    { name: "Journey", href: "/experience" },
+    { name: "About", href: "/#about" },
     { name: "Case Studies", href: "/#case-studies" },
     { name: "AI Systems", href: "/#ai-systems" },
     { name: "AI Products", href: "/#projects" },
